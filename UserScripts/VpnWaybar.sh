@@ -12,7 +12,7 @@ ICON_DISCONNECTED="󰦜" # Example: nf-mdi-shield_off_outline
 # --- Logic ---
 # Get active VPN connection name.
 # We look for connections of type 'vpn' that are currently active.
-ACTIVE_VPN_INFO=$(nmcli -t -f NAME,TYPE,STATE con show --active 2>/dev/null | grep ':vpn:')
+ACTIVE_VPN_INFO=$(nmcli -t -f NAME,TYPE,STATE con show --active 2>/dev/null | grep -P '(:vpn:)|(:wireguard:)')
 ACTIVE_VPN_NAME=$(echo "$ACTIVE_VPN_INFO" | cut -d':' -f1)
 # ACTIVE_VPN_STATE=$(echo "$ACTIVE_VPN_INFO" | cut -d':' -f3) # e.g., 'activated', 'activating'
 
