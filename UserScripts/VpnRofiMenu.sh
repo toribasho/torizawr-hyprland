@@ -18,7 +18,7 @@ ICON_CONNECT="󰴴"            # Example: nf-mdi-shield_link_variant_outline
 
 # --- Logic ---
 # Get active VPN connection name
-ACTIVE_VPN_NAME=$(nmcli -t -f NAME,TYPE con show --active 2>/dev/null | grep ':vpn$' | cut -d':' -f1)
+ACTIVE_VPN_NAME=$(nmcli -t -f NAME,TYPE con show --active 2>/dev/null | grep -P '(:wireguard$)|(:vpn$)' | cut -d':' -f1)
 
 ROFI_PROMPT="VPN Control"
 declare -a MENU_OPTIONS
@@ -36,7 +36,7 @@ if [ -n "$ACTIVE_VPN_NAME" ]; then
 fi
 
 # Get all configured VPN connections (NAME field, where TYPE is vpn)
-ALL_VPNS=$(nmcli -t -f NAME,TYPE connection show 2>/dev/null | grep ':vpn$' | cut -d':' -f1)
+ALL_VPNS=$(nmcli -t -f NAME,TYPE connection show 2>/dev/null | grep -P '(:wireguard$)|(:vpn$)' | cut -d':' -f1)
 
 # Add options to connect to VPNs that are not currently active
 while IFS= read -r vpn_name; do
