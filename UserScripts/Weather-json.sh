@@ -1,7 +1,7 @@
 #!/bin/bash
 
-city=Batumi
-timezone=+4
+city=Pulkovo
+timezone=+3
 cachedir=~/.cache/rbn
 cachefile=${0##*/}-$city
 cache_ttl=1800
