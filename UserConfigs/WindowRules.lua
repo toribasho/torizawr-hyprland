@@ -105,7 +105,7 @@ hl.window_rule({
     float = true,
     center = true,
     -- size = {970, 1170},
-    workspace = "active"
+    -- workspace = "active"
 })
 hl.window_rule({
     name = "ro-alternative-launcher",
