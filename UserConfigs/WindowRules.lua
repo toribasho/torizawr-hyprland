@@ -75,21 +75,21 @@ hl.window_rule({
     match = { class = "polkit-gnome-authentication-agent-1"},
     float = true,
     center = true,
-    workspace = "active"
+    -- workspace = "active"
 })
 hl.window_rule({
     name = "gnome-polkit",
     match = { class = "xdg-desktop-portal-gtk"},
     float = true,
     center = true,
-    workspace = "active"
+    -- workspace = "active"
 })
 hl.window_rule({
     name = "pavucontrol",
     match = { class = "org.pulseaudio.pavucontrol"},
     float = true,
     center = true,
-    workspace = "active"
+    -- workspace = "active"
 })
 hl.window_rule({
     name = "keepassa",
@@ -97,7 +97,7 @@ hl.window_rule({
     float = true,
     center = true,
     size = {970, 1170},
-    workspace = "active"
+    -- workspace = "active"
 })
 hl.window_rule({
     name = "tg-media-preview",
@@ -113,7 +113,7 @@ hl.window_rule({
     float = true,
     center = true,
     -- size = {970, 1170},
-    workspace = "active"
+    -- workspace = "active"
 })
 
 
@@ -129,7 +129,7 @@ if HostMachine == "arch-legion" then
         match = { title = "Active Hyprland Keybindings Map"},
         float = true,
         center = true,
-        workspace = "active",
+        -- workspace = "active",
         size = {900, 450}
     })
     hl.window_rule({
@@ -139,7 +139,7 @@ if HostMachine == "arch-legion" then
         -- center = true,
         move = {1815,48},
         size = {600, 800},
-        workspace = "active"
+        -- workspace = "active"
     })
     hl.window_rule({
         name = "gazzele-wifi-tui",
@@ -148,7 +148,7 @@ if HostMachine == "arch-legion" then
         -- center = true,
         move = {1753,53},
         size = {800, 1000},
-        workspace = "active"
+        -- workspace = "active"
     })
     hl.window_rule({
         name = "nm-connection-editor",
@@ -157,7 +157,7 @@ if HostMachine == "arch-legion" then
         -- center = true,
         move = {1815,48},
         size = {600, 800},
-        workspace = "active"
+        -- workspace = "active"
     })
     hl.window_rule({
         name = "rol-laucher-window",
@@ -165,7 +165,7 @@ if HostMachine == "arch-legion" then
         float = true,
         center = true,
         stay_focused = true,
-        workspace = "active",
+        -- workspace = "active",
         opacity = "0.9 0.6",
         size = {400, 450}
     })
