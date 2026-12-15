@@ -22,6 +22,8 @@ hl.on("hyprland.start", function ()
   hl.exec_cmd("pypr")
 -- Portal hyprland fix
   hl.exec_cmd(ScriptsDir .. "/PortalHyprland.sh")
+-- Script that handles disconnect from external display and moves all workspaces to current
+  hl.exec_cmd(UserScripts .. "HyprlandMonitorWorkspaceFixer.sh")
 -- User Defined Apps  for Arch-Legion
   if HostMachine == "arch-legion" then
   -- wallpaper
@@ -48,7 +50,7 @@ hl.on("hyprland.start", function ()
   -- NoGUI apps  
     hl.exec_cmd("syncthing-gtk")
     hl.exec_cmd("/usr/bin/hyprland-per-window-layout")
-    hl.exec_cmd(UserScripts .. "HyprlandMonitorWorkspaceFixer.sh")
+    
   end
 
 end)
