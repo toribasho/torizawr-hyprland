@@ -93,7 +93,7 @@ hl.window_rule({
 })
 hl.window_rule({
     name = "keepassa",
-    match = { class = "KeePassXC", title = "^pwdb.kdbx.*- KeePassXC$" },
+    match = { class = "org.keepassxc.KeePassXC", title = "^pwdb.kdbx.*" },
     float = true,
     center = true,
     size = {970, 1170},
