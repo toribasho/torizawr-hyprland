@@ -129,17 +129,14 @@ if HostMachine == "arch-legion" then
         match = { title = "Active Hyprland Keybindings Map"},
         float = true,
         center = true,
-        -- workspace = "active",
         size = {900, 450}
     })
     hl.window_rule({
         name = "blueman-manager",
         match = { class = "blueman-manager"},
         float = true,
-        -- center = true,
         move = {1815,48},
         size = {600, 800},
-        -- workspace = "active"
     })
     hl.window_rule({
         name = "gazzele-wifi-tui",
@@ -148,24 +145,27 @@ if HostMachine == "arch-legion" then
         -- center = true,
         move = {1753,53},
         size = {800, 1000},
-        -- workspace = "active"
     })
     hl.window_rule({
         name = "nm-connection-editor",
         match = { class = "nm-connection-editor"},
         float = true,
-        -- center = true,
         move = {1815,48},
         size = {600, 800},
-        -- workspace = "active"
     })
+    hl.window_rule({
+        name = "pipewire-audio",
+        match = { class = "org.pulseaudio.pavucontrol"},
+        float = true,
+        move = {1954,44},
+        size = {600, 800},
+    })    
     hl.window_rule({
         name = "rol-laucher-window",
         match = { class = "gjs"}, --, title = "Game Launcher"
         float = true,
         center = true,
         stay_focused = true,
-        -- workspace = "active",
         opacity = "0.9 0.6",
         size = {400, 450}
     })
